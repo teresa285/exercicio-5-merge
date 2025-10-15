@@ -10,5 +10,3 @@ function atualizarHora() {
 
     document.getElementById('horaAtual').innerText = hora + ':' + minutos + ':' + segundos;
 }
-
-
